@@ -38,3 +38,9 @@ The simulator and harness were downloaded from their official URLs on 16 Decembe
 | `local-test.mjs` | `51a877e51d8d1a5b3f6c6190d3a0ecd440c640e4234b6fa90daf8820301b3910` |
 
 The public documentation describes rules `s3.0.1`; the downloaded SDK exposes `s3.0.0`. Its patch changes map-family frequency. Tests of one family at a time do not prove compatibility with every future engine change. The platform's QuickJS smoke check, actual ranked sets and actual ladder rating must be evaluated separately. No payment or bounty acceptance is implied by these results.
+
+## Platform upload
+
+On 16 December 2026 at 11:59 UTC, the arena accepted version `v1` (`ver_7e3e22c8aa56`) for [earn-radar-vanguard](https://battle.training/bots/earn-radar-vanguard), with HTTP 201 and status `active: queued for ranked matches`. The official S3.0.1 smoke test survived nature, city and bridge with zero failures, timeouts or exceptions. This establishes upload acceptance, not 100 ranked sets or bounty eligibility.
+
+Independent review used a separate `gpt-6.3-astra` reviewer. A Pro model was unavailable in the session catalog; this review does not fulfill a separate Pro-only audit requirement.
